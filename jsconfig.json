@@ -1,0 +1,31 @@
+{
+  "typeAcquisition": {
+    "enable": true
+  },
+  "references": [
+    {
+      "path": ".wix/types/c1dmp/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/eljkb/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/ilvrz/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/omgqv/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/vw2ka/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/masterPage/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/backend/jsconfig.json"
+    },
+    {
+      "path": ".wix/types/public/jsconfig.json"
+    }
+  ]
+}
